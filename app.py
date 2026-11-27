@@ -1,9 +1,9 @@
 """
 CCS Analytical Saline Aquifer Storage Capacity & Injection Scheduler.
 
-Streamlit web application replicating and extending the analytical capacity
-models, VBA time-stepping macro, charts, and Eclipse schedule exporter from
-`For Aymen.xlsx`.
+Streamlit web application implementing analytical saline aquifer CCS storage
+capacity models, time-stepping injection scheduling, interactive charts, and
+Eclipse schedule export.
 """
 
 from __future__ import annotations
@@ -435,7 +435,7 @@ df_comb = combine_schedules(df_cyl, df_lin, n_wells=params.n_wells)
 # ---------------------------------------------------------------------------
 st.title("🌍 CCS Analytical Aquifer Storage Capacity & Injection Scheduler")
 st.caption(
-    f"Interactive web replacement for the `For Aymen.xlsx` analytical models & VBA time-stepping macro • "
+    f"Analytical saline aquifer CCS capacity screening & time-stepped injection scheduler • "
     f"P: **{params.p_init_bar:g} → {params.p_final_bar:g} bar** (+{params.ramp_bar_per_yr:.2f} bar/yr over {params.duration_yr:g} yr) • "
     f"T: **{params.temp_c:g} °C** • Diffusivity η: **{params.diffusivity_m2_s:.3f} m²/s**"
 )
@@ -889,8 +889,8 @@ with tab_eos:
 
     st.markdown(
         """
-        ### Excel Parity & Fixes Applied
-        Select **`Exact Excel Static Parity`** or **`Excel Frozen Macro Parity`** in the sidebar to verify exact digit-for-digit agreement with `For Aymen.xlsx`:
+        ### Benchmark Parity & Improvements
+        Select **`Exact Excel Static Parity`** or **`Excel Frozen Macro Parity`** in the sidebar to verify exact digit-for-digit agreement with the reference analytical spreadsheet:
         - **Cylindrical Finite (ra = 14 km):** `64.402 Mm³` (`8.294` compression + `56.109` outflow) = `28.579 Mt` at `443.76 kg/m³`.
         - **Cylindrical Frozen Macro (ra = 15 km, reD = 3.0):** `73.704 Mm³` (`8.294` compression + `65.410` outflow) = `41.192 Mt` at Year 25 (`1.964 MTPA`).
         - **Linear Finite (La1 = 32.7 km):** `56.746 Mm³` (`11.255` compression + `45.491` outflow) = `25.182 Mt` at `443.76 kg/m³`.

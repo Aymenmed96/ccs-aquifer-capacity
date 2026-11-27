@@ -1,4 +1,4 @@
-"""Exact numerical parity tests against `For Aymen.xlsx`."""
+"""Exact numerical parity tests against the analytical reference model."""
 
 import math
 import pytest
@@ -15,7 +15,7 @@ from ccs_model import (
 
 
 def excel_default_params() -> CCSParameters:
-    """Exact parameters from `For Aymen.xlsx` (sheet `Analytic (2)`)."""
+    """Reference parameters from the analytical benchmark case."""
     return CCSParameters(
         depth_m=2000.0,
         p_init_bar=200.0,

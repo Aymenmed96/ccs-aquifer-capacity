@@ -2,7 +2,7 @@
 
 An interactive Python web application built with **Streamlit**, **Plotly**, and **CoolProp** for rapid screening of **Carbon Capture and Storage (CCS)** capacity, pressure-constrained injection schedules, geomechanical limits, and reservoir simulation (`Eclipse`) deck generation in deep saline aquifers.
 
-This application replaces and extends an analytical Excel workbook & VBA time-stepping macro (`Analytic (2)`), providing instant recalculation, interactive visualizations, parametric sensitivity analysis, and NIST-grade CO₂ thermophysical properties across any reservoir pressure and temperature.
+This application implements an analytical saline aquifer capacity model and time-stepping injection scheduler, providing instant recalculation, interactive visualizations, parametric sensitivity analysis, and NIST-grade CO₂ thermophysical properties across any reservoir pressure and temperature.
 
 ---
 
@@ -19,7 +19,6 @@ This application replaces and extends an analytical Excel workbook & VBA time-st
 3. [Project Structure](#project-structure)
 4. [Running Locally](#running-locally)
 5. [Running Verification Tests](#running-verification-tests)
-6. [Deploying Online on Streamlit Community Cloud](#deploying-online-on-streamlit-community-cloud)
 
 ---
 
@@ -208,20 +207,3 @@ All 6 automated tests verify:
 - Exact numerical parity (`rel_tol = 1e-12`) for Infinite Cylindrical, Finite Closed Cylindrical, and Finite Closed Linear models
 - Exact parity with the 25-year time-stepped injection schedule
 - Valid Eclipse `GCONINJE` / `TSTEP` schedule generation
-
----
-
-## Deploying Online on Streamlit Community Cloud
-
-Hosting this app online is **free** with [Streamlit Community Cloud](https://share.streamlit.io):
-
-1. **Push this project to GitHub** (public or private repository).
-   - `.gitignore` is preconfigured to exclude `.venv/` and `*.xlsx` files so no confidential local workbooks are uploaded.
-2. Go to **[share.streamlit.io](https://share.streamlit.io)** and sign in with your **GitHub** account.
-3. Click **"Create app"** → **"Deploy a public app from GitHub"** (or private repo).
-4. Fill in:
-   - **Repository:** `Aymenmed96/ccs-aquifer-capacity`
-   - **Branch:** `main`
-   - **Main file path:** `app.py`
-5. *(Optional)* Click **Advanced settings** and verify **Python version = 3.12** (recommended so `CoolProp` installs from prebuilt wheels cleanly).
-6. Click **"Deploy!"**. Within ~1–2 minutes your app will be live at `https://<your-app-name>.streamlit.app`, and any future `git push` to `main` will auto-redeploy it!

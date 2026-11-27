@@ -1,8 +1,8 @@
 """
 Analytical CCS Saline Aquifer Storage Capacity & Injection Scheduling Engine.
 
-Faithfully implements and extends the analytical models and time-stepping macro
-from `For Aymen.xlsx` (sheet `Analytic (2)`):
+Implements analytical saline aquifer CO2 storage capacity models and
+time-stepping injection scheduling:
   1. Infinite cylindrical aquifer
   2. Finite closed cylindrical aquifer (radial store + surrounding aquifer)
   3. Finite closed linear/rectangular aquifer (up to 4 connected aquifer sides)
@@ -41,7 +41,7 @@ CYL_INF_AI: Tuple[float, ...] = (
     4.8534e-12,
 )
 
-# Embedded NIST CO2 density tables (Pressure [bar], Density [kg/m3]) from For Aymen.xlsx
+# Embedded NIST CO2 density tables (Pressure [bar], Density [kg/m3])
 NIST_CO2_50C: Tuple[Tuple[float, float], ...] = (
     (150.0, 699.75), (152.4, 705.51), (154.8, 711.00), (157.2, 716.25),
     (159.6, 721.27), (162.0, 726.09), (164.4, 730.72), (166.8, 735.18),
