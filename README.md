@@ -90,13 +90,16 @@ Aquifer outflow is $V_{\text{outflow}} = 2 \, V_{\text{comp}} \, W_{D,\infty}(t_
 - **Very late time ($t_D > 100$):** The app displays a validity warning on the infinite-aquifer polynomial and transitions cleanly to a late-time logarithmic radial asymptote for finite-aquifer boundary matching.
 
 #### B. Finite Closed Cylindrical Aquifer
-Defined by store radius $r_0$, outer no-flow aquifer radius $r_a$, dimensionless radius ratio $r_{eD} = r_a / r_0$, transition time $t_D^*$, and pseudo-steady-state geometry factor $J^*$:
+Defined by store radius $r_0$, outer no-flow aquifer radius $r_a$, dimensionless radius ratio $r_{eD} = r_a / r_0$, transition time $t_D^{\ast}$, and pseudo-steady-state geometry factor $J^{\ast}$:
 
-$$t_D^* = 0.4 \left(r_{eD}^2 - 1\right), \qquad J^* = \frac{r_{eD}^4 \ln(r_{eD})}{r_{eD}^2 - 1} + \frac{1 - 3 r_{eD}^2}{4}$$
+$$t_D^{\ast} = 0.4 \left(r_{eD}^2 - 1\right), \qquad J^{\ast} = \frac{r_{eD}^4 \ln(r_{eD})}{r_{eD}^2 - 1} + \frac{1 - 3 r_{eD}^2}{4}$$
 
-- For $t_D < t_D^*$ (infinite-acting period): $W_{D,\text{cyl}}(t_D) = W_{D,\infty}(t_D)$.
-- For $t_D \ge t_D^*$ (boundary-dominated / pseudo-steady-state period):
-  $$W_{D,\text{cyl}}(t_D) = \frac{t_D^*}{t_D} W_{D,\infty}(t_D^*) + \frac{\frac{1}{2}(r_{eD}^2 - 1)(t_D - t_D^*) + \frac{1}{4}(r_{eD}^2 - 1) J^* \left(e^{-2 t_D / J^*} - e^{-2 t_D^* / J^*}\right)}{t_D}$$
+- For $t_D < t_D^{\ast}$ (infinite-acting period): $W_{D,\text{cyl}}(t_D) = W_{D,\infty}(t_D)$.
+- For $t_D \ge t_D^{\ast}$ (boundary-dominated / pseudo-steady-state period):
+
+```math
+  W_{D,\text{cyl}}(t_D) = \frac{t_D^{\ast}}{t_D}\, W_{D,\infty}(t_D^{\ast}) + \frac{\frac{1}{2}(r_{eD}^2 - 1)(t_D - t_D^{\ast}) + \frac{1}{4}(r_{eD}^2 - 1)\, J^{\ast} \left(e^{-2 t_D / J^{\ast}} - e^{-2 t_D^{\ast} / J^{\ast}}\right)}{t_D}
+```
 
 #### C. Finite Closed Linear / Rectangular Aquifer
 A rectangular storage zone ($L_{r1} \times L_{r2}$, pore volume $V_w = L_{r1} L_{r2} h \phi$) connected along up to four sides to finite closed regional aquifer wings ($L_{a1}, L_{a2}, L_{a3}, L_{a4}$). Each active side $i$ has aquifer pore volume $V_{\text{aq},i}$ and dimensionless time $t_{D,i} = \eta t / L_{ai}^2$:
