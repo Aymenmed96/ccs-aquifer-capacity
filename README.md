@@ -176,8 +176,8 @@ CCS/
 ### Windows (Quickest)
 Double-click `run_app.bat`, or run in PowerShell:
 ```powershell
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/Aymenmed96/ccs-aquifer-capacity.git
+cd ccs-aquifer-capacity
 python -m venv .venv
 .\.venv\Scripts\pip.exe install -r requirements.txt
 .\.venv\Scripts\streamlit.exe run app.py
@@ -185,8 +185,8 @@ python -m venv .venv
 
 ### macOS / Linux
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/Aymenmed96/ccs-aquifer-capacity.git
+cd ccs-aquifer-capacity
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -220,7 +220,7 @@ Hosting this app online is **free** with [Streamlit Community Cloud](https://sha
 2. Go to **[share.streamlit.io](https://share.streamlit.io)** and sign in with your **GitHub** account.
 3. Click **"Create app"** → **"Deploy a public app from GitHub"** (or private repo).
 4. Fill in:
-   - **Repository:** `<your-username>/<your-repo>`
+   - **Repository:** `Aymenmed96/ccs-aquifer-capacity`
    - **Branch:** `main`
    - **Main file path:** `app.py`
 5. *(Optional)* Click **Advanced settings** and verify **Python version = 3.12** (recommended so `CoolProp` installs from prebuilt wheels cleanly).
