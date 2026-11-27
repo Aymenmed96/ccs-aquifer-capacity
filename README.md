@@ -1,5 +1,6 @@
 # 🌍 CCS Analytical Saline Aquifer Storage Capacity & Injection Scheduler
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([https://your-app-name.streamlit.app](https://ccs-aquifer-capacity-tfpxoeymclf9hsmutib2ab.streamlit.app))
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ccs-aquifer-capacity-tfpxoeymclf9hsmutib2ab.streamlit.app/)
 
 An interactive Python web application built with **Streamlit**, **Plotly**, and **CoolProp** for rapid screening of **Carbon Capture and Storage (CCS)** capacity, pressure-constrained injection schedules, geomechanical limits, and reservoir simulation (`Eclipse`) deck generation in deep saline aquifers.
 
