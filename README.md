@@ -113,7 +113,7 @@ Total linear outflow is $V_{\text{outflow}} = \sum_{i=1}^{4} V_{\text{aq},i} \, 
 
 ---
 
-### 4. Time-Stepped Injection Scheduling (Macro Replacement)
+### 4. Time-Stepped Injection Scheduling
 
 For each time step $k$ ($t_k = k \cdot \Delta t$, up to the injection duration):
 1. Pressure ramps linearly: $\Delta P_k = \min\left(\frac{\Delta P_{\max}}{T_{\text{dur}}} t_k, \, \Delta P_{\max}\right)$, $P_k = P_i + \Delta P_k$.
