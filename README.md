@@ -199,14 +199,3 @@ The app will open automatically at **`http://localhost:8501`**.
 
 ---
 
-## Running Verification Tests
-
-```bash
-python -m pytest -v
-```
-
-All 6 automated tests verify:
-- Hydraulic diffusivity and geomechanical stress calculations
-- Exact numerical parity (`rel_tol = 1e-12`) for Infinite Cylindrical, Finite Closed Cylindrical, and Finite Closed Linear models
-- Exact parity with the 25-year time-stepped injection schedule
-- Valid Eclipse `GCONINJE` / `TSTEP` schedule generation
